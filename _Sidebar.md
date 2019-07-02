@@ -1,1 +1,1 @@
-[LinkToPage1](https://github.com/yomy-bos/experiment/wiki/)
+[LinkToPage1](https://github.com/yomy-bos/experiment/wiki/Page1)
